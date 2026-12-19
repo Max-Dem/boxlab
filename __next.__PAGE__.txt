@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"/boxlab/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/boxlab/_next/static/chunks/17hoonqz--gzu.js"
+4:"/boxlab/_next/static/chunks/10ssj1dhbn2q0.js"
+5:"/boxlab/_next/static/chunks/1k3yygkz39z_u.js"
+6:"/boxlab/_next/static/chunks/0zb74yxlyx_z7.js"
+7:"/boxlab/_next/static/chunks/2ktn9lranr8yh.js"
+8:I[55578,["$2","$3","$4","$5","$6","$7"],"AppProviders"]
+9:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+a:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+b:I[74336,["$2","$3","$4","$5","$6","$7"],"TransitionLink"]
+f:"/boxlab/_next/static/chunks/252n63x-e4p7-.js"
+10:"/boxlab/_next/static/chunks/0kk_fo1cy1nn3.js"
+11:I[48700,["$2","$3","$4","$5","$6","$7","$f","$10"],"Hero"]
+12:"HorizontalShowcase"
+13:I[74963,["$2","$3","$4","$5","$6","$7","$f","$10"],"$12"]
+14:I[34265,["$2","$3","$4","$5","$6","$7","$f","$10"],"ServicesList"]
+15:I[61495,["$2","$3","$4","$5","$6","$7","$f","$10"],"HomeOutro"]
+16:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4","$5","$6","$7"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4","$5","$6","$7"],"$1c"]
+:HL["/boxlab/_next/static/chunks/120kqzu5zm9qw.css","style"]
+:HL["/boxlab/_next/static/chunks/0k1q1f5105f82.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{}],["$","$L13",null,{}],["$","$L14",null,{}],["$","$L15",null,{}]],[["$","script","script-0",{"src":"/boxlab/_next/static/chunks/252n63x-e4p7-.js","async":true}],["$","script","script-1",{"src":"/boxlab/_next/static/chunks/0kk_fo1cy1nn3.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/boxlab/_next/static/chunks/120kqzu5zm9qw.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/boxlab/_next/static/chunks/0k1q1f5105f82.css","precedence":"next"}],["$","script","script-0",{"src":"/boxlab/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/boxlab/_next/static/chunks/17hoonqz--gzu.js","async":true}],["$","script","script-2",{"src":"/boxlab/_next/static/chunks/10ssj1dhbn2q0.js","async":true}],["$","script","script-3",{"src":"/boxlab/_next/static/chunks/1k3yygkz39z_u.js","async":true}],["$","script","script-4",{"src":"/boxlab/_next/static/chunks/0zb74yxlyx_z7.js","async":true}],["$","script","script-5",{"src":"/boxlab/_next/static/chunks/2ktn9lranr8yh.js","async":true}]],["$","html",null,{"lang":"ru","className":"sBcVZq_variable ON88Zq_variable jT37qW_variable yCS1vW_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","section",null,{"className":"not-found","aria-labelledby":"not-found-title","children":[["$","div",null,{"className":"grid-guides","aria-hidden":"true","children":[["$","span","0",{"className":"guide-col"}],["$","span","1",{"className":"guide-col"}],["$","span","2",{"className":"guide-col"}],["$","span","3",{"className":"guide-col"}],["$","span","4",{"className":"guide-col"}],["$","span","5",{"className":"guide-col"}],["$","span","6",{"className":"guide-col"}],["$","span","7",{"className":"guide-col"}],["$","span","8",{"className":"guide-col"}],["$","span","9",{"className":"guide-col"}],["$","span","10",{"className":"guide-col"}],["$","span","11",{"className":"guide-col"}]]}],["$","div",null,{"className":"container-x not-found__inner","children":[["$","p",null,{"className":"kicker","children":[["$","span",null,{"className":"kicker__dot","aria-hidden":"true"}],"Ошибка 404 / Форма потерялась"]}],["$","div",null,{"className":"not-found__stage","children":[["$","span",null,{"className":"not-found__code font-latin","aria-hidden":"true","children":"404"}],["$","div",null,{"className":"not-found__copy","children":[["$","h1",null,{"id":"not-found-title","className":"not-found__title font-display","children":"Такой страницы нет в лаборатории."}],["$","p",null,{"className":"not-found__text","children":"Возможно, ссылка устарела или кейс ещё не собран. Зато экспонат на фоне жив — он остаётся на месте, куда бы вы ни перешли."}],["$","div",null,{"className":"not-found__actions","children":[["$","$Lb",null,{"href":"/","className":"btn btn--primary btn--lg","data-cursor-label":"НА ГЛАВНУЮ","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M20 12H5"}],["$","path",null,{"d":"m11 6-6 6 6 6"}]]}],"На главную"]}],["$","$Lb",null,{"href":"/work","className":"btn btn--ghost btn--lg","children":["Открыть архив",["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M7 17 17 7"}],["$","path",null,{"d":"M8 7h9v9"}]]}]]}]]}]]}]]}]]}]]}],[]]}]}]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070709"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BoxLab — дизайн- и 3D-студия"}],["$","meta","1",{"name":"description","content":"BoxLab — концепт-студия дизайна и 3D. Живая WebGL-сцена на процедурных шейдерах, кейсы, шоукейс и лаборатория интерактивной формы."}],["$","meta","2",{"name":"application-name","content":"BoxLab"}],["$","meta","3",{"name":"author","content":"BoxLab"}],["$","meta","4",{"name":"keywords","content":"дизайн-студия,3D,WebGL,Three.js,GLSL,айдентика,motion,BoxLab"}],["$","meta","5",{"property":"og:title","content":"BoxLab — дизайн- и 3D-студия"}],["$","meta","6",{"property":"og:description","content":"Форма, которую хочется трогать: айдентика, WebGL-сцены и motion-системы концепт-студии BoxLab."}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$d"}},"u":"$@28","b":"ay0ppEziJG6r4QOUi1kYA"}
+29:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+18:null
+1e:["$","meta","7",{"property":"og:site_name","content":"BoxLab"}]
+1f:["$","meta","8",{"property":"og:locale","content":"ru_RU"}]
+20:["$","meta","9",{"property":"og:type","content":"website"}]
+21:["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","11",{"name":"twitter:title","content":"BoxLab — дизайн- и 3D-студия"}]
+23:["$","meta","12",{"name":"twitter:description","content":"Концепт-студия дизайна и 3D: айдентика, WebGL-сцены, motion-системы."}]
+24:["$","link","13",{"rel":"icon","href":"/boxlab/icon.svg?icon.058ptcc61jtrh.svg","sizes":"any","type":"image/svg+xml"}]
+25:["$","$L29","14",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+28:true
+d:C
+c:"$undefined"
+27:"$undefined"
+19:"$undefined"

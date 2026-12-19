@@ -1,0 +1,12 @@
+:HL["/boxlab/_next/static/chunks/120kqzu5zm9qw.css","style"]
+:HL["/boxlab/_next/static/chunks/0k1q1f5105f82.css","style"]
+:HL["/boxlab/_next/static/media/01d917b2efda642a-s.p.0y1w0k24nk0rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/2b81eeca71e9850c-s.p.3vm0tq4e-zz_5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/3383ca8b946b84c9-s.p.3o02-8iknf6dl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/99a2019bdfa8519b-s.p.176arc174-8zp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/9d9d8fde33b299ed-s.p.1bk8_xp319hr4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/boxlab/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
+0:{"b":"ay0ppEziJG6r4QOUi1kYA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
